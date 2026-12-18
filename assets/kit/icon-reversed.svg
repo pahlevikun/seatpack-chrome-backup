@@ -5,7 +5,7 @@
       <rect x="136" y="184" width="232" height="224" rx="40"/>
     </clipPath>
   </defs>
-  <path d="M 188 200 C 188 108, 348 108, 348 200" fill="none" stroke="#EA4335" stroke-width="16" stroke-linecap="round"/>
+  <path d="M 188 200 C 188 108, 348 108, 348 200" fill="none" stroke="#ff2033" stroke-width="16" stroke-linecap="round"/>
   <g clip-path="url(#bagbody)">
     <rect x="136" y="228" width="232" height="64" fill="#ffffff"/>
     <rect x="136" y="292" width="232" height="58" fill="#ffffff"/>
@@ -14,7 +14,7 @@
     <rect x="232" y="198" width="40" height="10" rx="3" fill="#ffffff"/>
   </g>
   <rect x="136" y="184" width="232" height="224" rx="40" fill="none" stroke="#3C4043" stroke-width="7"/>
-  <path d="M 368 230 C 420 258, 408 304, 330 322" fill="none" stroke="#EA4335" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 368 230 C 420 258, 408 304, 330 322" fill="none" stroke="#ff2033" stroke-width="5" stroke-linecap="round"/>
   <g>
     <rect x="304" y="300" width="160" height="88" rx="14" fill="#ffffff" stroke="#4285F4" stroke-width="4"/>
     <circle cx="326" cy="322" r="6" fill="#ffffff"/>
