@@ -1,0 +1,23 @@
+{
+  "product": "seatpack",
+  "id": "seatpack",
+  "selection": "A",
+  "tagline": "Take your setup with you",
+  "workflow": [
+    "Choose",
+    "Pack",
+    "Restore"
+  ],
+  "colors": [
+    "#ff7561",
+    "#cb2138",
+    "#51192a",
+    "#ffeee7"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "darkIconColors": [
+    "#4d2b38",
+    "#291c2b"
+  ]
+}
